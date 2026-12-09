@@ -1,0 +1,50 @@
+column,source,code_or_item,family,articles
+fies_severe,FAOSTAT FS,Prevalence of severe food insecurity in the total population (percent),outcome,"SRCJ, DR, AY"
+fies_mod_sev,FAOSTAT FS,Prevalence of moderate or severe food insecurity in the total population (percent),outcome,"SRCJ, DR"
+pou,FAOSTAT FS,Prevalence of undernourishment (percent),outcome (NOT a predictor),"AZ, AA"
+cereal_import_dependency,FAOSTAT FS,Cereal import dependency ratio,trade,AY
+food_imports_share_exports,FAOSTAT FS,Value of food imports in total merchandise exports,trade,AY (Trade_balance)
+irrigated_share_arable,FAOSTAT FS,Percent of arable land equipped for irrigation,agriculture,AY
+food_supply_variability,FAOSTAT FS,Per capita food supply variability,agriculture,AY
+caloric_losses,FAOSTAT FS,Incidence of caloric losses at retail distribution level,agriculture,AY
+dietary_energy_adequacy,FAOSTAT FS,Average dietary energy supply adequacy,agriculture,"AY, SH (energy supply)"
+protein_supply,FAOSTAT FS,Average protein supply,agriculture,AY
+fat_supply,FAOSTAT FS,Average fat supply,agriculture,AY
+staple_energy_share,FAOSTAT FS,"Share of dietary energy supply derived from cereals, roots and tubers",agriculture,SH (inverse of non-staple share)
+gdp_pc_ppp,WDI,NY.GDP.PCAP.PP.KD,macro,"SRCJ, SH, AY, AZ"
+inflation,WDI,FP.CPI.TOTL.ZG,macro,AY
+unemployment,WDI,SL.UEM.TOTL.ZS,macro,"AY, SRCJ"
+fdi_inflow_pct_gdp,WDI,BX.KLT.DINV.WD.GD.ZS,macro,AY
+poverty_headcount,WDI,SI.POV.DDAY,macro,AA (poverty line indicator); sparse
+food_production_index,WDI,AG.PRD.FOOD.XD,agriculture,AZ
+co2_per_capita,WDI,EN.GHG.CO2.PC.CE.AR5,climate,AY
+ghg_total_mt,WDI,EN.GHG.ALL.MT.CE.AR5,climate,AY
+literacy_adult,WDI,SE.ADT.LITR.ZS,social,AY
+secondary_enrol_female,WDI,SE.SEC.ENRR.FE,social,SH
+life_exp_female,WDI,SP.DYN.LE00.FE.IN,social,SH (ratio built below)
+life_exp_male,WDI,SP.DYN.LE00.MA.IN,social,SH (ratio built below)
+urban_pop_pct,WDI,SP.URB.TOTL.IN.ZS,demographic,"SRCJ, SH"
+pop_growth,WDI,SP.POP.GROW,demographic,AY
+pop_0_14_pct,WDI,SP.POP.0014.TO.ZS,demographic,SH
+water_safely_managed,WDI,SH.H2O.SMDW.ZS,health/infrastructure,AY
+water_basic,WDI,SH.H2O.BASW.ZS,health/infrastructure,SH (safe water access)
+sanitation_safely_managed,WDI,SH.STA.SMSS.ZS,health/infrastructure,AY
+sanitation_basic,WDI,SH.STA.BASS.ZS,health/infrastructure,SH
+electricity_access,WDI,EG.ELC.ACCS.ZS,health/infrastructure,AY
+malaria_incidence,WDI,SH.MLR.INCD.P3,health/infrastructure,AY (they used Malaria Atlas Project)
+battle_deaths,WDI,VC.BTL.DETH,conflict,none (UCDP via WDI; not in the six articles)
+fies_mod_sev_wdi,WDI,SN.ITK.MSFI.ZS,outcome cross-check,same series as FAOSTAT
+fies_severe_wdi,WDI,SN.ITK.SVFI.ZS,outcome cross-check,same series as FAOSTAT
+wgi_political_stability,WGI (WB API source 3),GOV_WGI_PV.EST,governance,"AY, SH"
+wgi_gov_effectiveness,WGI (WB API source 3),GOV_WGI_GE.EST,governance,"SH, AZ"
+wgi_rule_of_law,WGI (WB API source 3),GOV_WGI_RL.EST,governance,"SH, AZ"
+wgi_corruption_control,WGI (WB API source 3),GOV_WGI_CC.EST,governance,"SH, AZ"
+wgi_voice_accountability,WGI (WB API source 3),GOV_WGI_VA.EST,governance,"SH, AZ"
+wgi_regulatory_quality,WGI (WB API source 3),GOV_WGI_RQ.EST,governance,"SH (merged with effectiveness), AZ"
+temp_anomaly_c,Our World in Data / ERA5,annual-temperature-anomalies.csv,climate,DR (they used ERA5-Land vs 1981-2010; OWID uses ERA5 vs 1991-2020)
+temp_mean_c,Our World in Data / ERA5,average-annual-surface-temperature.csv,climate,DR (annual mean temperature)
+conflict_death_rate,Our World in Data / UCDP,death-rate-in-armed-conflicts.csv,conflict,"none (UCDP deaths per 100,000, where they occurred)"
+hdi,UNDP HDR 2025,hdi_YYYY columns,macro/social,DR (they used the subnational SHDI)
+wgi_composite,derived,mean of the six WGI estimates,governance,AZ
+life_exp_ratio_f_m,derived,female / male life expectancy,social,SH
+nonstaple_energy_share,derived,"100 - share from cereals, roots and tubers",agriculture,SH (share of energy from non-staples)
