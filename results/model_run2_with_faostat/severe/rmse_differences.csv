@@ -1,0 +1,7 @@
+comparison,rmse_difference,ci_low,ci_high,identical_predictions,share_of_draws_elastic_net_better
+elastic_net minus elastic_net_1se,0.0,0.0,0.0,True,
+elastic_net minus lasso,0.0,0.0,0.0,True,
+elastic_net minus ridge,-1.5677111590273753,-3.215080957885203,0.030047191100522178,False,0.853
+elastic_net minus ols,-2.823202281145498,-5.69891511052931,0.06020461635126976,False,0.79
+elastic_net minus training_mean,-1.734071143418678,-6.331705026256347,3.074478946835901,False,0.774
+elastic_net minus persistence,9.035158542965423,4.814935097706655,14.176599626400119,False,0.0

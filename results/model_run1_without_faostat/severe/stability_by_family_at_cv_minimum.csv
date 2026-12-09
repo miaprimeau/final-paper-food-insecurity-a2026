@@ -1,0 +1,8 @@
+family,n_predictors,any_member_selected_frequency
+agriculture,1,1.0
+climate,4,1.0
+demographic,3,1.0
+governance,6,1.0
+health/infrastructure,6,1.0
+macro,5,1.0
+social,4,1.0
