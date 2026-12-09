@@ -4,12 +4,12 @@ Individual final paper, MATH60033A (HEC Montréal), Mia Primeau.
 
 ## Reproduce everything
 
-From this folder, with Python 3.10 or newer:
+From this folder, with Python 3.12 (the version this was tested with):
 
 ```bash
 pip install -r requirements.txt
-python get_data.py       # downloads once, caches in data/raw/, builds data/processed/panel.csv
-python run_model.py      # all models, benchmarks, robustness runs and figures (under a minute)
+python run_model.py      # uses the cached data already in data/ (a few minutes)
+python get_data.py       # optional: re-downloads the sources and rebuilds data/processed/panel.csv
 ```
 
 Read `results/tables/data_report.md` (what was downloaded, what failed, coverage) and then
@@ -32,7 +32,6 @@ python run_model.py --selftest   # the whole model pipeline on a made-up panel, 
 | `data/processed/panel.csv` | One row per country-year, 2015-2023. |
 | `results/tables/` | Data report and variable list. |
 | `results/model/` | `summary.md`, then one folder per run: `main`, `severe`, `gap2020`, `log_outcome`. |
-| `_superseded/` | An earlier version of the pipeline, kept for the record; not used. |
 
 ## Seeds and provenance
 
