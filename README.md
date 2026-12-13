@@ -1,4 +1,4 @@
-# What predicts national food insecurity? An elastic net on a global FIES panel
+# Which determinants predict national food insecurity? An elastic net analysis of 157 countries, 2015–2023
 
 Individual final paper, MATH60033A (HEC Montréal), Mia Primeau.
 
@@ -32,8 +32,9 @@ python run_model.py --selftest   # the whole model pipeline on a made-up panel, 
 | `data/processed/panel.csv` | One row per country-year, 2015-2023. |
 | `results/tables/` | Data report and variable list. |
 | `results/model/` | `summary.md`, then one folder per run: `main`, `severe`, `gap2020`, `log_outcome`. |
+| `results/model_run1_without_faostat/`, `results/model_run2_with_faostat/` | Earlier runs of the same pipeline, kept for transparency (run 1 without the FAOSTAT predictors, run 2 with them). The paper reports the final run in `results/model/`. |
 
 ## Seeds and provenance
 
 Seed 60033 for every random step. Download dates and sources are recorded in
-`results/tables/data_report.md` and `results/tables/variables.csv`.
+`results/tables/data_report.md` and `results/tables/variables.csv`. See `PROVENANCE.md` for the sources and the one stated assumption.
